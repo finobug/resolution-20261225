@@ -1,7 +1,9 @@
 # Resolution Already Broken
 
 [![make.fun](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg)](https://make.fun/bounties/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
-[![rank/reward](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg?repo=finobug/resolution-20261225)](https://make.fun/bounties/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
+[![rank](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/finobug/resolution-20261225/rank.svg)](https://make.fun/bounties/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/leaderboard)
+[![reward](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/finobug/resolution-20261225/reward.svg)](https://make.fun/bounties/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/leaderboard)
+Lihat bounty-nya di https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6 untuk detailnya.
 
 Entry make.fun oleh finobug untuk bounty `u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6`.
 
